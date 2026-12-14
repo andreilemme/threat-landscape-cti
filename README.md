@@ -14,6 +14,7 @@ indicadores (IOCs) e sugestões de detecção para SOC.
 | Caminho | Conteúdo |
 |---|---|
 | `docs/panorama-ameacas.md` | Panorama: as ameaças mais relevantes, com TTPs mapeadas no MITRE ATT&CK |
+| `docs/ransomware-brasil-2026.md` | Ransomware no Brasil em 2026: números públicos do relatório Brandefense e leitura defensiva para SOC (atualizado em 14/12/2026) |
 | `docs/metodologia.md` | Como o levantamento é feito: fontes, coleta, análise e priorização |
 | `iocs/iocs-exemplo.csv` | Indicadores de exemplo (históricos e públicos) em formato CSV |
 | `scripts/mitre_tecnicas.py` | Lista técnicas do MITRE ATT&CK Enterprise por tática |
