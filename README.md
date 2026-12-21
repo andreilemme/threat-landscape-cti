@@ -4,10 +4,11 @@ Estudo pessoal de Threat Intelligence: levantamento do panorama de ameaças
 relevante para empresas brasileiras, com mapeamento no MITRE ATT&CK,
 indicadores (IOCs) e sugestões de detecção para SOC.
 
-> Projeto de laboratório, construído do zero a partir de fontes públicas
-> (MITRE ATT&CK, CISA, relatórios públicos de segurança). Não contém dados,
-> indicadores ou material de nenhum empregador. Os IOCs de exemplo são
-> históricos e públicos, e estão identificados como tal.
+> No CPQD eu ajudava no Threat Landscape mensal apresentado pra gestores.
+> Esse repo é a minha versão pessoal desse estudo, feita só com fontes
+> públicas (MITRE ATT&CK, CISA, relatórios públicos de segurança), sem
+> dado de empregador nenhum. Os IOCs de exemplo são históricos e públicos,
+> e estão identificados como tal.
 
 ## Estrutura
 
@@ -21,11 +22,11 @@ indicadores (IOCs) e sugestões de detecção para SOC.
 
 ## Ameaças cobertas
 
-- **Ransomware** — dupla extorsão, acesso inicial por phishing e serviços remotos expostos
-- **Phishing / BEC** — roubo de credenciais e fraude por e-mail corporativo
-- **Infostealers** — roubo de credenciais e sessões de navegador
-- **Exploração de vulnerabilidades** — serviços expostos e falhas sem correção
-- **Acesso inicial via credenciais válidas** — brute force, credential stuffing e vazamentos
+- **Ransomware**: dupla extorsão, acesso inicial por phishing e serviços remotos expostos
+- **Phishing / BEC**: roubo de credenciais e fraude por e-mail corporativo
+- **Infostealers**: roubo de credenciais e sessões de navegador
+- **Exploração de vulnerabilidades**: serviços expostos e falhas sem correção
+- **Acesso inicial via credenciais válidas**: brute force, credential stuffing e vazamentos
 
 Cada ameaça está mapeada com as técnicas do MITRE ATT&CK correspondentes
 em `docs/panorama-ameacas.md`.
@@ -40,13 +41,13 @@ pip install requests
 python3 scripts/mitre_tecnicas.py --tatica initial-access
 ```
 
-3. Adapte os IOCs e as sugestões de detecção ao seu ambiente — o arquivo
+3. Adapte os IOCs e as sugestões de detecção ao seu ambiente: o arquivo
    `iocs/iocs-exemplo.csv` é um ponto de partida, não uma lista de bloqueio
    pronta para produção.
 
 ## Fontes
 
-- MITRE ATT&CK — https://attack.mitre.org
-- CISA — https://www.cisa.gov
+- MITRE ATT&CK: https://attack.mitre.org
+- CISA: https://www.cisa.gov
 - Relatórios públicos de fornecedores de segurança e de comunidades de CTI
   (ver `docs/metodologia.md`)
